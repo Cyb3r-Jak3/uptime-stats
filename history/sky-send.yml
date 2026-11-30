@@ -1,7 +1,7 @@
 url: https://skysend.cyberjake.xyz/api/health
-status: down
-code: 503
-responseTime: 168
-lastUpdated: 2026-11-30T05:39:28.460Z
+status: up
+code: 200
+responseTime: 193
+lastUpdated: 2026-11-30T05:47:10.203Z
 startTime: 2026-11-08T18:15:20.526Z
 generator: Upptime <https://github.com/upptime/upptime>
