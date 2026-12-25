@@ -1,7 +1,7 @@
 url: https://send.cyberjake.xyz/__heartbeat__
 status: down
-code: 500
-responseTime: 3354
-lastUpdated: 2026-12-25T12:04:43.682Z
+code: 503
+responseTime: 121
+lastUpdated: 2026-12-25T13:03:59.177Z
 startTime: 2023-05-28T22:02:58.000Z
 generator: Upptime <https://github.com/upptime/upptime>
