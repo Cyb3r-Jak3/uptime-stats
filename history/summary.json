@@ -61,8 +61,8 @@
     "status": "up",
     "uptime": "97.52%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "30.41%",
-    "uptimeMonth": "37.65%",
+    "uptimeWeek": "30.57%",
+    "uptimeMonth": "37.69%",
     "uptimeYear": "92.32%",
     "time": 896,
     "timeDay": 384,
@@ -132,17 +132,17 @@
     "url": "https://skysend.cyberjake.xyz/api/health",
     "icon": "https://skysend.cyberjake.xyz/logo.svg",
     "slug": "sky-send",
-    "status": "down",
-    "uptime": "72.87%",
-    "uptimeDay": "99.63%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "58.77%",
-    "uptimeYear": "72.87%",
-    "time": 4223,
-    "timeDay": 158,
+    "status": "up",
+    "uptime": "72.86%",
+    "uptimeDay": "98.77%",
+    "uptimeWeek": "99.82%",
+    "uptimeMonth": "58.75%",
+    "uptimeYear": "72.86%",
+    "time": 4220,
+    "timeDay": 159,
     "timeWeek": 212,
-    "timeMonth": 7683,
-    "timeYear": 4223,
+    "timeMonth": 7670,
+    "timeYear": 4220,
     "dailyMinutesDown": {
       "2026-11-21": 161,
       "2026-11-24": 1060,
@@ -160,7 +160,7 @@
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1197,
-      "2026-12-28": 5
+      "2026-12-28": 18
     }
   }
 ]
